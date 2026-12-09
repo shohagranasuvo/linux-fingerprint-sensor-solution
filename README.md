@@ -14,6 +14,12 @@ Replaces the broken default Linux `fprintd` / Bozorth3 stack with a reverse-engi
 
 ---
 
+## Check your device first
+
+This project targets Goodix USB IDs `27c6:581a` and `27c6:589a`. Run `lsusb` and compare your device ID with the supported hardware table before choosing an installation option.
+
+[See supported hardware](#-supported-hardware--systems) · [Browse release packages](https://github.com/shohagranasuvo/linux-fingerprint-sensor-solution/releases)
+
 ## 💻 Supported Hardware & Systems
 
 | Item | Details |
