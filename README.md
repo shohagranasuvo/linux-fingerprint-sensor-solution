@@ -12,6 +12,11 @@ A complete, production-ready Linux biometric driver, PAM authentication stack, a
 
 Replaces the broken default Linux `fprintd` / Bozorth3 stack with a reverse-engineered **Dense Ridge-Flow Matcher (DRFM)** and **Adaptive Template Learning (`gx_templateStudy`)**, delivering the seamless **Windows Hello** unlock experience on Linux.
 
+
+## Desktop interface
+
+![Goodix GM168 GTK management window with sensor status and enrollment controls in a clean profile](docs/screenshots/preview.jpg)
+
 ---
 
 ## Check your device first
