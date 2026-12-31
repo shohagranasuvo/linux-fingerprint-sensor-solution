@@ -12,6 +12,10 @@ A complete, production-ready Linux biometric driver, PAM authentication stack, a
 
 Replaces the broken default Linux `fprintd` / Bozorth3 stack with a reverse-engineered **Dense Ridge-Flow Matcher (DRFM)** and **Adaptive Template Learning (`gx_templateStudy`)**, delivering the seamless **Windows Hello** unlock experience on Linux.
 
+[![A fingerprint sensor that only worked on Windows lights up green on Linux.](media/brag.gif)](media/brag.mp4)
+
+[Watch the video with sound](media/brag.mp4)
+
 
 ## Desktop interface
 
